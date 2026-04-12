@@ -1,0 +1,41 @@
+{
+  "name": "node-validation-playground",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Exploring Node.js validation libraries through advanced patterns ensures runtime security and type integrity, complemented by a 70% bundle reduction via Rspack’s Rust-based tree-shaking.",
+  "main": "index.js",
+  "scripts": {
+    "demo:parse": "tsx src/01-parse-dont-validate.ts",
+    "demo:async": "tsx src/02-async-validation.ts",
+    "demo:joi": "tsx src/03-joi-schema.ts",
+    "demo:ajv": "tsx src/04-ajv-performance.ts",
+    "demo:valibot": "tsx src/05-valibot-modular.ts",
+    "demo:api": "tsx src/06-api-gateway.ts",
+    "demo:branded": "tsx src/07-branded-types.ts",
+    "demo:recursive": "tsx src/08-recursive-schemas.ts",
+    "bench:size": "./scripts/bundle-size.sh",
+    "bench:tools": "./scripts/tool-comparison.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "@rspack/cli": "^1.7.11",
+    "@rspack/core": "^1.7.11",
+    "@swc/cli": "^0.8.1",
+    "@swc/core": "^1.15.24",
+    "@types/joi": "^17.2.3",
+    "@types/node": "^25.6.0",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "ajv": "^8.18.0",
+    "ajv-formats": "^3.0.1",
+    "joi": "^18.1.2",
+    "valibot": "^1.3.1",
+    "zod": "^4.3.6"
+  }
+}
